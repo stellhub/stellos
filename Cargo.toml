@@ -1,0 +1,12 @@
+[workspace]
+members = [
+    "crates/stellos-core",
+    "crates/stellos-kernel",
+]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+repository = "https://github.com/stellhub/stellos"
+homepage = "https://github.com/stellhub/stellos"
+authors = ["StellHub"]

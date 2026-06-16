@@ -1,0 +1,11 @@
+[package]
+name = "stellos-kernel"
+version = "0.1.0"
+edition.workspace = true
+repository.workspace = true
+homepage.workspace = true
+authors.workspace = true
+description = "Minimal kernel runtime skeleton for StellOS."
+
+[dependencies]
+stellos-core = { path = "../stellos-core" }

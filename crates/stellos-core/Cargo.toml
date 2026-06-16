@@ -1,0 +1,10 @@
+[package]
+name = "stellos-core"
+version = "0.1.0"
+edition.workspace = true
+repository.workspace = true
+homepage.workspace = true
+authors.workspace = true
+description = "Core release, package, and service models for StellOS."
+
+[dependencies]
